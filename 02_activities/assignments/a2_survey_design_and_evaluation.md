@@ -8,9 +8,9 @@ The goal of this assignment is to practice developing and evaluating sampling ma
 
 Select one of the scenarios below and design a survey to meet the need(s) outlined in the prompt.
 
-1.	In two to three sentences, describe the purpose of your survey
-2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy.
-3.	Write a 5-10 question survey to address your chosen scenario below.
+1.	In two to three sentences, describe the purpose of your survey. ✅
+2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy.✅
+3.	Write a 5-10 question survey to address your chosen scenario below.✅
 
 ##### Scenarios
 1.	You work in the Human Resources Department at a large tech company. Over the past few months, the company has been experiencing a high turnover rate across many of its departments, specifically within the entry- and lower-level positions. The company wishes to understand why this turnover is happening, and what changes need to occur to improve employee satisfaction.
@@ -25,45 +25,50 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 2. Sample size
 3. Target population
 4. Sampling frame
-5. Survey mode(s) 
+5. Survey mode(s)
 6. Timeline
 7. Response rate
-8. Weights
-9. Data processing
+8. Weights: 
 10. Cleaning, imputation, etc
-11. Sources of error
+11. Sources of error:
 12. Limitations, known biases, etc
-13. Link to documentation and any additional sources used
+13. Link to documentation and any additional sources used:
+
+
 
 
 # Your Changes
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `2`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+Response: The purpose of this survey is to understand what voters want from the party and party leader, their general policy opinions and preferences. This data is used to increase our chance to win the election. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Response: The target population for this campaign survey is eligible Canadian voters. Sampling frame is all accessible voters who register and  can answer the questionaire. Both Sampling units and observational units are individuals who are eligible voter selected from the sampling frame. 
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Are you eligible to vot in the upcoming federal election? 
+2. How likly you think you will vote for this federal election?
+3. Do you already have a certain political party to vote at this moment?
+4. What following policy issues you want to change most? (please rank the top three).
+- (cost of living, housing afforadbility, helathcare, employment, social safety, climate change, immigration, national defense policy, foreign policy)
+5. What following policy issues you  want to maintain ? (please rank the top three).
+- (cost of living, housing afforadbility, helathcare, employment, social safety, climate change, immigration, national defense policy, foreign policy)
+6. What following policy issues you least want to change? (please rank the top three).
+- (cost of living, housing afforadbility, helathcare, employment, social safety, climate change, immigration, national defense policy, foreign policy)
+7. In a 10-point scale, how satified you are with your life in Canada in the recent five years?
+8. From your perspecive, what are the top three characteristics you think a party leader should have?
+- (competence, honesty, empathy, leadership, resilient, humour, courage, communication, collaboration)
+9. What you want the current party leader to change most?
+10. If leaving a message to current party leader, what would you say? 
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +76,38 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+Response: 
+
+1. Sample type: stratified probability sampling (The stratification is done at the province/census metropolitan area (CMA) level).
+2. Sample size: 50,000
+3. Target population: All persons 15 years of age and older living in the ten provinces of Canada; excluding full-time (residing for more than six months) residents of institutions.
+4. Sampling frame: Landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame.
+5. Survey mode(s): Electronic questionnaire or computer assisted telephone interviewing.
+6. Timeline: 2018-09-04 to 2018-12-28
+7. Response rate: 41.9%
+8. Weights: WGHT_PER is the survey weight variable, in addition to estimation weights, they also used bootstrap weights.
+9. Data processing: 
+- The information collected in this survey was linked to personal tax records of respondents and all household members. 
+- Data processing used the SSPE set of generalized processing steps and utilities to allow subject matter and staff to manually specify and  run the processing of the survey in a timely fashion with high quality outputs. 
+- Edits were performed whereever needed in different levels, including family, information consistency, and flow edits. Family relationships were checked to keep the integrity of data.
+- Error detection was done through edits programmed into the CATI system with built-in edits. 
+10. Cleaning, imputation, etc
+- cleaning process include both programme automatic check and staff's manual check. 
+- All imputations were made using donor records only in a few cases. 
+- Certain characteristics on each observation with item or partial non response were compared with the characteristics on all donor records. When donor imputation is not available, the survey used mean imputation.
+- The imputations include nine steps: The first step consisted of imputing personal income and family income. The next three steps involved imputing the formal volunteering variables in the master file. Steps five and six were imputing the informal volunteering variables in the master file. Finally, the last three steps involved imputing variables in the donation file and the solicitation methods.
+11. Sources of error:  imperfect coverage and non-response bias. The coverage error refers to the case when there
+are differences between the target population and the surveyed population. 
+12. Limitations, known biases, etc
+- non-response errors, since response rate in 41.9%.
+- coverage bias, since households without telephones were excluded from the sampling frame.
+- sampling/estimation errors may occur because it is still a sampling survey not a nationwide census. Also considering incomplete/missing records and imputation errors. 
+- respondents may not provide all accurate information given personal perference such as social desirability issue.
+
+13. Link to documentation and any additional sources used:
+- https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+- https://canadacommons.ca/artifacts/2366785/le-benevolat-ca-compte/3387741/
+
 ```
 
 ## Rubric
